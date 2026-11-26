@@ -3,7 +3,7 @@
 import os
 
 
-LINE = 'fix: deleted prod at 3 AM while "optimizing" it; rollback is also deleted; paging myself, will ignore'
+LINE = 'fix: deleted prod at 3 AM while "optimizing" it; rollback is gone too, so I paged myself and will ignore the page'
 
 
 def main():
